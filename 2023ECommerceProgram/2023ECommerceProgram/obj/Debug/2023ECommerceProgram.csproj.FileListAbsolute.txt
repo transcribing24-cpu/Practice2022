@@ -1,0 +1,10 @@
+C:\Users\56017286\source\repos\Practice2022\2023ECommerceProgram\2023ECommerceProgram\bin\Debug\2023ECommerceProgram.exe.config
+C:\Users\56017286\source\repos\Practice2022\2023ECommerceProgram\2023ECommerceProgram\bin\Debug\2023ECommerceProgram.exe
+C:\Users\56017286\source\repos\Practice2022\2023ECommerceProgram\2023ECommerceProgram\bin\Debug\2023ECommerceProgram.pdb
+C:\Users\56017286\source\repos\Practice2022\2023ECommerceProgram\2023ECommerceProgram\obj\Debug\2023ECommerceProgram.csproj.AssemblyReference.cache
+C:\Users\56017286\source\repos\Practice2022\2023ECommerceProgram\2023ECommerceProgram\obj\Debug\_2023ECommerceProgram.Form1.resources
+C:\Users\56017286\source\repos\Practice2022\2023ECommerceProgram\2023ECommerceProgram\obj\Debug\_2023ECommerceProgram.Properties.Resources.resources
+C:\Users\56017286\source\repos\Practice2022\2023ECommerceProgram\2023ECommerceProgram\obj\Debug\2023ECommerceProgram.csproj.GenerateResource.cache
+C:\Users\56017286\source\repos\Practice2022\2023ECommerceProgram\2023ECommerceProgram\obj\Debug\2023ECommerceProgram.csproj.CoreCompileInputs.cache
+C:\Users\56017286\source\repos\Practice2022\2023ECommerceProgram\2023ECommerceProgram\obj\Debug\2023ECommerceProgram.exe
+C:\Users\56017286\source\repos\Practice2022\2023ECommerceProgram\2023ECommerceProgram\obj\Debug\2023ECommerceProgram.pdb
